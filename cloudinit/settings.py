@@ -21,6 +21,9 @@ DEFAULT_RUN_DIR = "/run/cloud-init"
 # What u get if no config is provided
 CFG_BUILTIN = {
     "datasource_list": [
+        # Before NoCloud: PlanetNode VMs expose a Proxmox cidata drive that
+        # would otherwise make NoCloud claim the boot first.
+        "PlanetNode",
         "NoCloud",
         "ConfigDrive",
         "LXD",

@@ -128,7 +128,7 @@ DI_SYSTEMD_VIRTUALIZATION=${SYSTEMD_VIRTUALIZATION:-}
 DI_DSNAME=""
 # this has to match the builtin list in cloud-init, it is what will
 # be searched if there is no setting found in config.
-DI_DSLIST_DEFAULT="MAAS ConfigDrive NoCloud AltCloud Azure Bigstep \
+DI_DSLIST_DEFAULT="MAAS ConfigDrive PlanetNode NoCloud AltCloud Azure Bigstep \
 CloudSigma CloudStack DigitalOcean Vultr AliYun Ec2 GCE OpenNebula OpenStack \
 VMware OVF SmartOS Scaleway Hetzner IBMCloud Oracle Exoscale RbxCloud UpCloud \
 LXD NWCS Akamai WSL CloudCIX"
@@ -1637,6 +1637,11 @@ dscheck_Hetzner() {
 
 dscheck_NWCS() {
     dmi_sys_vendor_is NWCS && return ${DS_FOUND}
+    return ${DS_NOT_FOUND}
+}
+
+dscheck_PlanetNode() {
+    dmi_sys_vendor_is PlanetNode && return ${DS_FOUND}
     return ${DS_NOT_FOUND}
 }
 

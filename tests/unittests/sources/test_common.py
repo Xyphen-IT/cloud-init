@@ -28,6 +28,7 @@ from cloudinit.sources import DataSourceOpenNebula as OpenNebula
 from cloudinit.sources import DataSourceOpenStack as OpenStack
 from cloudinit.sources import DataSourceOracle as Oracle
 from cloudinit.sources import DataSourceOVF as OVF
+from cloudinit.sources import DataSourcePlanetNode as PlanetNode
 from cloudinit.sources import DataSourceRbxCloud as RbxCloud
 from cloudinit.sources import DataSourceScaleway as Scaleway
 from cloudinit.sources import DataSourceSmartOS as SmartOS
@@ -47,6 +48,7 @@ DEFAULT_LOCAL = [
     IBMCloud.DataSourceIBMCloud,
     LXD.DataSourceLXD,
     MAAS.DataSourceMAASLocal,
+    PlanetNode.DataSourcePlanetNode,
     NoCloud.DataSourceNoCloud,
     OpenNebula.DataSourceOpenNebula,
     Oracle.DataSourceOracle,

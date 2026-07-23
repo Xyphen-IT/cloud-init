@@ -48,6 +48,7 @@ mapping between datasource module names and ``dsname`` in the table below.
     DataSourceOpenStack.py, OpenStack
     DataSourceOracle.py, Oracle
     DataSourceOVF.py, OVF
+    DataSourcePlanetNode.py, PlanetNode
     DataSourceRbxCloud.py, RbxCloud
     DataSourceScaleway.py, Scaleway
     DataSourceSmartOS.py, Joyent

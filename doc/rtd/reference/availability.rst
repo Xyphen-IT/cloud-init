@@ -84,6 +84,7 @@ environments in the public cloud:
 - Zadara Edge Cloud Platform
 - 3DS Outscale
 - Akamai
+- PlanetNode
 
 Additionally, ``cloud-init`` is supported on these private clouds:
 

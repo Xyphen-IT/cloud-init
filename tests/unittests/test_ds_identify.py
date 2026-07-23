@@ -735,6 +735,8 @@ class TestDsIdentify(DsIdentifyBase):
             pytest.param("CloudCIX", True, id="cloudcix_found"),
             # NWCS is identified in sys_vendor.
             pytest.param("NWCS", True, id="nwcs_found"),
+            # PlanetNode is identified in sys_vendor.
+            pytest.param("PlanetNode", True, id="planetnode_found"),
             # SmartOS cloud identified by SmartDC in dmi.
             pytest.param("SmartOS-bhyve", True, id="smartos_bhyve"),
             # SmartOS cloud identified on lxbrand container.
@@ -2304,6 +2306,10 @@ VALID_CFG = {
     "Hetzner-dmidecode": {
         "ds": "Hetzner",
         "mocks": [{"name": "dmi_decode", "ret": 0, "RET": "Hetzner"}],
+    },
+    "PlanetNode": {
+        "ds": "PlanetNode",
+        "files": {P_SYS_VENDOR: "PlanetNode\n"},
     },
     "NWCS": {"ds": "NWCS", "files": {P_SYS_VENDOR: "NWCS\n"}},
     "NWCS-kenv": {
